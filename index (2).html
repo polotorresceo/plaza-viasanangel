@@ -1,557 +1,543 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Colágeno Atomy — Secreto Asiático para Piel Joven</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Directorio de Marcas — Vía San Ángel</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
   :root {
-    --cream: #FAF6F0;
-    --warm: #F2E8DA;
-    --gold: #C9933A;
-    --gold-light: #E8BC72;
-    --dark: #1C1410;
-    --text: #3A2E25;
-    --muted: #7A6A5A;
-    --green: #3D6B4F;
-    --green-light: #EAF2EC;
+    --bg: #F5F0E8;
+    --surface: #FDFAF4;
+    --text: #1A1208;
+    --muted: #7A6F5E;
+    --accent: #C4732A;
+    --accent-light: #F0E0C8;
+    --border: rgba(26,18,8,0.1);
+    --web-bg: #E8F0FA;
+    --web-text: #1A4A8A;
+    --fb-bg: #E8EEF8;
+    --fb-text: #1A3A7A;
   }
 
-  html { scroll-behavior: smooth; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
 
   body {
-    background: var(--cream);
+    background: var(--bg);
     color: var(--text);
     font-family: 'DM Sans', sans-serif;
     font-weight: 400;
-    line-height: 1.7;
-    overflow-x: hidden;
+    min-height: 100vh;
   }
 
-  /* HERO */
-  .hero {
-    background: linear-gradient(160deg, #1C1410 0%, #3A2410 60%, #5C3420 100%);
-    color: #fff;
+  /* HEADER */
+  header {
+    background: var(--text);
+    color: var(--bg);
+    padding: 3rem 2rem 2.5rem;
     text-align: center;
-    padding: 60px 24px 50px;
     position: relative;
     overflow: hidden;
   }
-  .hero::before {
+  header::before {
     content: '';
     position: absolute;
     inset: 0;
-    background: radial-gradient(ellipse at 50% 0%, rgba(201,147,58,0.25) 0%, transparent 70%);
+    background: repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 40px,
+      rgba(196,115,42,0.06) 40px,
+      rgba(196,115,42,0.06) 80px
+    );
   }
-  .hero-badge {
-    display: inline-block;
-    background: var(--gold);
-    color: #fff;
+  .header-inner { position: relative; z-index: 1; }
+  .header-label {
+    font-family: 'DM Sans', sans-serif;
     font-size: 11px;
     font-weight: 500;
-    letter-spacing: 2px;
+    letter-spacing: 0.2em;
     text-transform: uppercase;
-    padding: 6px 18px;
-    border-radius: 40px;
-    margin-bottom: 22px;
-    position: relative;
+    color: var(--accent);
+    margin-bottom: 0.75rem;
   }
-  .hero h1 {
+  header h1 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(26px, 6vw, 44px);
+    font-size: clamp(2rem, 5vw, 3.5rem);
     font-weight: 700;
-    line-height: 1.25;
-    margin-bottom: 18px;
-    position: relative;
-    max-width: 680px;
-    margin-left: auto;
-    margin-right: auto;
+    line-height: 1.1;
+    color: var(--bg);
+    margin-bottom: 0.75rem;
   }
-  .hero h1 em {
-    font-style: italic;
-    color: var(--gold-light);
-  }
-  .hero-sub {
-    font-size: 16px;
-    color: rgba(255,255,255,0.75);
+  header p {
+    font-size: 14px;
+    color: rgba(245,240,232,0.6);
     max-width: 480px;
-    margin: 0 auto 32px;
-    position: relative;
+    margin: 0 auto 1.5rem;
   }
-  .hero-img {
-    width: 100%;
-    max-width: 500px;
-    border-radius: 16px;
-    margin: 0 auto 0;
-    display: block;
-    position: relative;
-    box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+  .header-address {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(196,115,42,0.2);
+    border: 1px solid rgba(196,115,42,0.3);
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 12px;
+    color: #F0C880;
   }
 
-  /* SECTION BASE */
-  .section { padding: 56px 24px; max-width: 640px; margin: 0 auto; }
-  .section-title {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(22px, 5vw, 32px);
-    font-weight: 700;
-    color: var(--dark);
-    margin-bottom: 18px;
-    line-height: 1.3;
+  /* SEARCH */
+  .search-wrap {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 1.25rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
   }
-  .section-title span { color: var(--gold); }
-  .body-text { font-size: 16px; color: var(--text); line-height: 1.8; }
-  .muted { color: var(--muted); }
+  .search-wrap input {
+    flex: 1;
+    min-width: 200px;
+    padding: 10px 16px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    background: var(--bg);
+    color: var(--text);
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .search-wrap input:focus { border-color: var(--accent); }
+  .search-wrap input::placeholder { color: var(--muted); }
+  .count-badge {
+    font-size: 13px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .count-badge span {
+    font-weight: 500;
+    color: var(--accent);
+  }
 
-  /* PROBLEMA */
-  .problema {
-    background: var(--warm);
-    border-left: 4px solid var(--gold);
-    border-radius: 12px;
-    padding: 28px 24px;
+  /* MAIN */
+  main {
+    max-width: 1100px;
     margin: 0 auto;
-    max-width: 640px;
+    padding: 2.5rem 2rem 4rem;
   }
-  .problema p { font-size: 17px; line-height: 1.8; }
-  .stat-row {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 12px;
-    margin-top: 28px;
-  }
-  .stat-box {
-    background: #fff;
-    border-radius: 12px;
-    padding: 18px 12px;
-    text-align: center;
-    border: 1px solid rgba(201,147,58,0.2);
-  }
-  .stat-num {
-    font-family: 'Playfair Display', serif;
-    font-size: 28px;
-    font-weight: 700;
-    color: var(--gold);
-    display: block;
-  }
-  .stat-label { font-size: 12px; color: var(--muted); margin-top: 4px; }
 
-  /* MÉTODO CASERO */
-  .steps-wrap {
+  /* CATEGORY */
+  .category { margin-bottom: 3rem; }
+  .category-header {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--text);
+  }
+  .category-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .category-count {
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 0.05em;
+  }
+
+  /* GRID */
+  .brands-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 10px;
+  }
+
+  /* CARD */
+  .brand-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 16px;
     display: flex;
     flex-direction: column;
-    gap: 14px;
-    margin-top: 24px;
-  }
-  .step {
-    display: flex;
-    align-items: flex-start;
-    gap: 16px;
-    background: #fff;
-    border-radius: 12px;
-    padding: 16px 18px;
-    border: 1px solid rgba(0,0,0,0.06);
-  }
-  .step-num {
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    background: var(--warm);
-    border: 2px solid var(--gold-light);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Playfair Display', serif;
-    font-weight: 700;
-    font-size: 15px;
-    color: var(--gold);
-    flex-shrink: 0;
-  }
-  .step p { font-size: 15px; line-height: 1.5; padding-top: 5px; }
-
-  .bridge-box {
-    background: linear-gradient(135deg, #1C1410, #3A2410);
-    color: #fff;
-    border-radius: 16px;
-    padding: 32px 28px;
-    text-align: center;
-    margin-top: 36px;
-  }
-  .bridge-box p { font-size: 17px; line-height: 1.8; color: rgba(255,255,255,0.85); }
-  .bridge-box strong { color: var(--gold-light); }
-
-  /* PRODUCTO IMÁGENES */
-  .product-imgs {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 14px;
-    margin: 28px 0;
-  }
-  .product-imgs img {
-    width: 100%;
-    border-radius: 14px;
-    object-fit: cover;
-    aspect-ratio: 3/4;
-    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
-  }
-  .product-imgs img.full {
-    grid-column: 1 / -1;
-    aspect-ratio: 16/9;
-    object-fit: cover;
-  }
-
-  /* VIDEO */
-  .video-wrap {
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 16px 48px rgba(0,0,0,0.18);
-    margin: 24px 0;
-    position: relative;
-    padding-top: 56.25%;
-  }
-  .video-wrap iframe {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    border: 0;
-  }
-
-  /* BENEFICIOS */
-  .benefits-section { background: var(--green-light); padding: 56px 24px; }
-  .benefits-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 14px;
-    max-width: 640px;
-    margin: 24px auto 0;
-  }
-  .benefit-card {
-    background: #fff;
-    border-radius: 14px;
-    padding: 20px 16px;
-    border: 1px solid rgba(61,107,79,0.15);
-  }
-  .benefit-icon { font-size: 26px; margin-bottom: 10px; display: block; }
-  .benefit-title { font-weight: 500; font-size: 15px; color: var(--green); margin-bottom: 6px; }
-  .benefit-desc { font-size: 13px; color: var(--muted); line-height: 1.6; }
-
-  /* TESTIMONIOS */
-  .testimonios-section { background: var(--dark); padding: 56px 24px; }
-  .testimonios-title {
-    font-family: 'Playfair Display', serif;
-    font-size: 26px;
-    color: #fff;
-    text-align: center;
-    margin-bottom: 28px;
-  }
-  .testimonios-title span { color: var(--gold-light); }
-  .testimonios-grid {
-    display: grid;
-    gap: 16px;
-    max-width: 640px;
-    margin: 0 auto;
-  }
-  .testimonio {
-    background: rgba(255,255,255,0.05);
-    border: 1px solid rgba(255,255,255,0.1);
-    border-radius: 14px;
-    padding: 22px 20px;
-  }
-  .stars { color: var(--gold-light); font-size: 15px; margin-bottom: 10px; letter-spacing: 2px; }
-  .testimonio p { font-size: 15px; color: rgba(255,255,255,0.82); line-height: 1.7; font-style: italic; }
-  .testimonio-author { font-size: 13px; color: var(--gold-light); margin-top: 12px; font-weight: 500; }
-
-  /* OFERTA / CTA */
-  .oferta-section {
-    background: linear-gradient(160deg, #FAF6F0, #F2E4CC);
-    padding: 56px 24px;
-    text-align: center;
-  }
-  .oferta-badge {
-    display: inline-block;
-    background: #E84040;
-    color: #fff;
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    padding: 6px 16px;
-    border-radius: 40px;
-    margin-bottom: 20px;
-    animation: pulse 2s infinite;
-  }
-  @keyframes pulse {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.04); }
-  }
-  .oferta-title {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(24px, 5vw, 36px);
-    color: var(--dark);
-    margin-bottom: 10px;
-    line-height: 1.25;
-  }
-  .oferta-sub { font-size: 15px; color: var(--muted); margin-bottom: 28px; }
-  .flags { font-size: 28px; letter-spacing: 8px; margin-bottom: 28px; }
-
-  .cta-primary {
-    display: block;
-    background: var(--gold);
-    color: #fff;
-    text-decoration: none;
-    font-size: 17px;
-    font-weight: 500;
-    padding: 18px 32px;
-    border-radius: 50px;
-    margin-bottom: 14px;
-    max-width: 400px;
-    margin-left: auto;
-    margin-right: auto;
-    box-shadow: 0 8px 28px rgba(201,147,58,0.4);
-    transition: transform 0.2s, box-shadow 0.2s;
-  }
-  .cta-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 36px rgba(201,147,58,0.5); }
-
-  .cta-secondary {
-    display: block;
-    background: #25D366;
-    color: #fff;
-    text-decoration: none;
-    font-size: 16px;
-    font-weight: 500;
-    padding: 16px 32px;
-    border-radius: 50px;
-    margin-bottom: 32px;
-    max-width: 400px;
-    margin-left: auto;
-    margin-right: auto;
-    box-shadow: 0 8px 24px rgba(37,211,102,0.35);
-    transition: transform 0.2s;
-  }
-  .cta-secondary:hover { transform: translateY(-2px); }
-
-  .garantia {
-    display: flex;
-    align-items: center;
-    justify-content: center;
     gap: 10px;
+    transition: border-color 0.2s, transform 0.15s;
+  }
+  .brand-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+  }
+  .brand-name {
     font-size: 14px;
-    color: var(--muted);
-    max-width: 400px;
-    margin: 0 auto;
-  }
-  .garantia-icon { font-size: 22px; }
-
-  /* VENDEDOR */
-  .vendedor-section {
-    background: #fff;
-    padding: 40px 24px;
-    text-align: center;
-    border-top: 1px solid rgba(0,0,0,0.06);
-  }
-  .vendedor-avatar {
-    width: 64px;
-    height: 64px;
-    border-radius: 50%;
-    background: var(--warm);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Playfair Display', serif;
-    font-size: 24px;
-    font-weight: 700;
-    color: var(--gold);
-    margin: 0 auto 14px;
-    border: 2px solid var(--gold-light);
-  }
-  .vendedor-name { font-weight: 500; font-size: 17px; color: var(--dark); margin-bottom: 4px; }
-  .vendedor-sub { font-size: 14px; color: var(--muted); margin-bottom: 14px; }
-  .vendedor-cta {
-    display: inline-block;
-    background: #25D366;
-    color: #fff;
-    text-decoration: none;
-    font-size: 15px;
     font-weight: 500;
-    padding: 12px 28px;
-    border-radius: 50px;
+    color: var(--text);
+    line-height: 1.3;
   }
+  .links {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .link-btn {
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: opacity 0.15s;
+    letter-spacing: 0.02em;
+  }
+  .link-btn:hover { opacity: 0.75; }
+  .link-web { background: var(--web-bg); color: var(--web-text); }
+  .link-fb { background: var(--fb-bg); color: var(--fb-text); }
+  .link-maps { background: #E8F5E8; color: #1A6A1A; }
+  .no-link {
+    font-size: 11px;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  /* ICON DOTS */
+  .icon-web::before { content: '◈ '; }
+  .icon-fb::before  { content: '▲ '; }
+
+  /* HIDDEN */
+  .category.hidden { display: none; }
+  .brand-card.hidden { display: none; }
 
   /* FOOTER */
   footer {
-    background: var(--dark);
-    color: rgba(255,255,255,0.4);
     text-align: center;
+    padding: 2rem;
     font-size: 12px;
-    padding: 20px 24px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
   }
+  footer a { color: var(--accent); text-decoration: none; }
 
-  /* SCROLL ANIMATION */
-  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
-  .reveal.visible { opacity: 1; transform: none; }
+  @media (max-width: 600px) {
+    header { padding: 2rem 1rem; }
+    main { padding: 1.5rem 1rem 3rem; }
+    .search-wrap { padding: 1rem; }
+    .brands-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  }
 </style>
 </head>
 <body>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-badge">✨ Secreto asiático revelado</div>
-  <h1>La piel joven que deseas… viene <em>desde adentro</em></h1>
-  <p class="hero-sub">Descubre el método que miles de mujeres en Asia han usado por décadas para mantener una piel firme y radiante.</p>
-  <img class="hero-img" src="https://i.ibb.co/dwbdmnNQ/Gemini-Generated-Image-6oradg6oradg6ora.png" alt="Colágeno Atomy — piel joven" />
-</section>
-
-<!-- PROBLEMA -->
-<div style="padding: 48px 24px;">
-  <div class="problema reveal">
-    <p>Después de los <strong>30 años</strong>, tu cuerpo empieza a producir <strong>menos colágeno cada día</strong>…</p>
-    <p style="margin-top:12px;">Eso significa arrugas más visibles, piel menos firme y una pérdida de ese brillo natural que tanto extrañamos 😔</p>
-    <div class="stat-row">
-      <div class="stat-box">
-        <span class="stat-num">-1%</span>
-        <div class="stat-label">colágeno por año desde los 25</div>
-      </div>
-      <div class="stat-box">
-        <span class="stat-num">30%</span>
-        <div class="stat-label">menos colágeno a los 40 años</div>
-      </div>
-      <div class="stat-box">
-        <span class="stat-num">5x</span>
-        <div class="stat-label">más efectivo ingerido que aplicado</div>
-      </div>
+<header>
+  <div class="header-inner">
+    <div class="header-label">Directorio Comercial</div>
+    <h1>Vía San Ángel</h1>
+    <p>Todas las marcas de la plaza, organizadas por categoría con sus enlaces oficiales.</p>
+    <div class="header-address">
+      📍 Atlixcáyotl 1504, Reserva Territorial Atlixcáyotl, Puebla
     </div>
   </div>
+</header>
+
+<div class="search-wrap">
+  <input type="text" id="search" placeholder="Buscar marca..." oninput="filterBrands()" autocomplete="off" />
+  <div class="count-badge">Mostrando <span id="count">85</span> marcas</div>
 </div>
 
-<!-- MÉTODO CASERO -->
-<section class="section reveal">
-  <h2 class="section-title">El método casero <span>viral</span> que circula en redes</h2>
-  <p class="body-text muted" style="margin-bottom: 8px;">Muchas personas usan la <strong>membrana del huevo</strong> para nutrir su piel. Contiene colágeno, proteínas y aminoácidos. ¿Funciona? Un poco. Pero hay algo mucho más poderoso:</p>
-  <div class="steps-wrap">
-    <div class="step"><div class="step-num">1</div><p>Extrae la membrana interna del huevo</p></div>
-    <div class="step"><div class="step-num">2</div><p>Deja secar 2–3 días sobre papel</p></div>
-    <div class="step"><div class="step-num">3</div><p>Tritura hasta obtener polvo fino</p></div>
-    <div class="step"><div class="step-num">4</div><p>Mezcla con aceite de coco orgánico</p></div>
-    <div class="step"><div class="step-num">5</div><p>Aplica por las noches como mascarilla</p></div>
-  </div>
+<main id="main">
 
-  <div class="bridge-box">
-    <p>Este método <strong>ayuda desde fuera</strong>…<br/>pero el <strong>verdadero cambio ocurre desde dentro.</strong><br/>El colágeno ingerido llega directo a donde tu piel más lo necesita. 💥</p>
-  </div>
-</section>
-
-<!-- PRODUCTO: IMÁGENES + VIDEO -->
-<section class="section reveal" style="padding-top: 0;">
-  <h2 class="section-title">Conoce el <span>Colágeno Premium</span> de Atomy</h2>
-  <div class="product-imgs">
-    <img src="https://i.ibb.co/b0J7qMb/Colageno-atomy.jpg" alt="Colágeno Atomy — producto" />
-    <img src="https://i.ibb.co/NgCFThk8/colagenoat04.jpg" alt="Colágeno Atomy — resultados" />
-  </div>
-
-  <p class="body-text muted" style="margin-bottom: 16px; text-align: center;">Mira cómo funciona en este video 👇</p>
-
-  <div class="video-wrap">
-    <iframe src="https://www.youtube.com/embed/eGH8tEhPV68" title="Colágeno Atomy — Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-  </div>
-</section>
-
-<!-- BENEFICIOS -->
-<section class="benefits-section reveal">
-  <div style="max-width: 640px; margin: 0 auto; text-align: center;">
-    <h2 class="section-title" style="color: var(--green);">¿Por qué <span>Atomy Colágeno</span>?</h2>
-  </div>
-  <div class="benefits-grid">
-    <div class="benefit-card">
-      <span class="benefit-icon">✨</span>
-      <div class="benefit-title">Piel más firme</div>
-      <div class="benefit-desc">Apoya la estructura dérmica desde dentro para una firmeza visible.</div>
+  <!-- BANCOS -->
+  <section class="category" data-cat="Bancos">
+    <div class="category-header">
+      <span class="category-name">Bancos</span>
+      <span class="category-count">8 marcas</span>
     </div>
-    <div class="benefit-card">
-      <span class="benefit-icon">💧</span>
-      <div class="benefit-title">Hidratación profunda</div>
-      <div class="benefit-desc">Retiene humedad natural y mejora la elasticidad de la piel.</div>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">Banco del Bajío</div><div class="links"><a href="https://www.bb.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/BancoBajio" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">BBVA</div><div class="links"><a href="https://www.bbva.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/bbvamexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Banorte</div><div class="links"><a href="https://www.banorte.com" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/banorte" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">HSBC</div><div class="links"><a href="https://www.hsbc.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/HSBCMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Inbursa</div><div class="links"><a href="https://www.inbursa.com" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/InbursaMX" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Santander Select</div><div class="links"><a href="https://www.santander.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/SantanderMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Santander</div><div class="links"><a href="https://www.santander.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/SantanderMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Scotiabank</div><div class="links"><a href="https://www.scotiabank.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/ScotiabankMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
     </div>
-    <div class="benefit-card">
-      <span class="benefit-icon">🌿</span>
-      <div class="benefit-title">Ingredientes naturales</div>
-      <div class="benefit-desc">Fórmula limpia, sin rellenos ni químicos dañinos.</div>
-    </div>
-    <div class="benefit-card">
-      <span class="benefit-icon">🔬</span>
-      <div class="benefit-title">Respaldo científico</div>
-      <div class="benefit-desc">Tecnología coreana de vanguardia avalada por dermatólogos.</div>
-    </div>
-    <div class="benefit-card">
-      <span class="benefit-icon">🚀</span>
-      <div class="benefit-title">Resultados rápidos</div>
-      <div class="benefit-desc">Muchas usuarias reportan mejoras visibles desde las primeras semanas.</div>
-    </div>
-    <div class="benefit-card">
-      <span class="benefit-icon">🌍</span>
-      <div class="benefit-title">Envío internacional</div>
-      <div class="benefit-desc">Disponible en México, EE.UU. y Canadá con envío gratis.</div>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- TESTIMONIOS -->
-<section class="testimonios-section reveal">
-  <h2 class="testimonios-title">Lo que dicen <span>nuestras clientas</span></h2>
-  <div class="testimonios-grid">
-    <div class="testimonio">
-      <div class="stars">★★★★★</div>
-      <p>"Llevaba años buscando algo que realmente funcionara. Con Atomy Colágeno mi piel se siente más suave y firme. ¡En serio se nota el cambio!"</p>
-      <div class="testimonio-author">— María G., Guadalajara 🇲🇽</div>
+  <!-- CASAS DE CAMBIO -->
+  <section class="category" data-cat="Casas de cambio / Empeños">
+    <div class="category-header">
+      <span class="category-name">Casas de cambio / Empeños</span>
+      <span class="category-count">4 marcas</span>
     </div>
-    <div class="testimonio">
-      <div class="stars">★★★★★</div>
-      <p>"Al principio dudé, pero lo intenté. Después de un mes mis líneas de expresión se ven mucho menos marcadas. Lo recomiendo 100%."</p>
-      <div class="testimonio-author">— Sandra L., Houston 🇺🇸</div>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">Hir Casa</div><div class="links"><a href="https://www.hircasa.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/HirCasa" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Hashem</div><div class="links"><a href="https://www.facebook.com/HashemCasaDeCambio" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Montepío</div><div class="links"><a href="https://www.montepio.org.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/MontepioPuebla" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Nacional Monte de Piedad</div><div class="links"><a href="https://www.montepiedad.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/NacionalMontedePiedad" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
     </div>
-    <div class="testimonio">
-      <div class="stars">★★★★★</div>
-      <p>"Mis amigos me preguntan qué estoy haciendo diferente. Simplemente: este colágeno. Piel luminosa y llena de vida."</p>
-      <div class="testimonio-author">— Patricia M., Ciudad de México 🇲🇽</div>
+  </section>
+
+  <!-- SUPERMERCADOS -->
+  <section class="category" data-cat="Supermercados / Tiendas">
+    <div class="category-header">
+      <span class="category-name">Supermercados / Tiendas</span>
+      <span class="category-count">3 marcas</span>
     </div>
-  </div>
-</section>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">Walmart</div><div class="links"><a href="https://www.walmart.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/WalmartMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">La Concordia</div><div class="links"><span class="no-link">Sin enlace disponible</span></div></div>
+      <div class="brand-card"><div class="brand-name">Prichos</div><div class="links"><a href="https://www.facebook.com/prichos.puebla" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+    </div>
+  </section>
 
-<!-- OFERTA CTA -->
-<section class="oferta-section reveal">
-  <div class="oferta-badge">🔥 Oferta por tiempo limitado</div>
-  <h2 class="oferta-title">¡Empieza tu transformación hoy!</h2>
-  <p class="oferta-sub">Accede directo a la tienda oficial y aprovecha envío gratis</p>
-  <div class="flags">🇲🇽 🇺🇸 🇨🇦</div>
+  <!-- RESTAURANTES -->
+  <section class="category" data-cat="Restaurantes">
+    <div class="category-header">
+      <span class="category-name">Restaurantes</span>
+      <span class="category-count">12 marcas</span>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">A Toda Salsa</div><div class="links"><a href="https://www.facebook.com/ATodaSalsaPuebla" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Café Escarlata</div><div class="links"><a href="https://www.facebook.com/cafeescarlata" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">La California</div><div class="links"><a href="https://www.facebook.com/lacaliforniapuebla" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Moyo</div><div class="links"><a href="https://www.moyo.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/MoyoMX" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Salad Bowl</div><div class="links"><a href="https://www.facebook.com/SaladBowlPuebla" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Shake Shack</div><div class="links"><a href="https://www.shakeshack.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/shakeshackmx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Vips</div><div class="links"><a href="https://www.vips.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/VIPSMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">SushiRoll</div><div class="links"><a href="https://www.sushiroll.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/SushiRollMX" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Bola de Oro</div><div class="links"><a href="https://www.facebook.com/boladeoro.puebla" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Topolino</div><div class="links"><a href="https://www.facebook.com/topolinopuebla" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Domino's</div><div class="links"><a href="https://www.dominos.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/DominosMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Pasteko</div><div class="links"><a href="https://www.facebook.com/pasteko.puebla" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+    </div>
+  </section>
 
-  <a href="https://m-mx.atomy.com/product/X04059" class="cta-primary">🛒 IR A LA TIENDA OFICIAL AHORA</a>
-  <a href="https://wa.me/522214282564?text=Quiero%20info%20del%20colageno" class="cta-secondary">📲 Quiero más información por WhatsApp</a>
+  <!-- ISLAS -->
+  <section class="category" data-cat="Islas">
+    <div class="category-header">
+      <span class="category-name">Islas</span>
+      <span class="category-count">10 marcas</span>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">Globo</div><div class="links"><a href="https://www.globo.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/globomx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Fix Co</div><div class="links"><a href="https://www.facebook.com/fixco.mx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Fragancias Europeas</div><div class="links"><a href="https://www.facebook.com/FraganciasEuropeasMX" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">La Crepería</div><div class="links"><a href="https://www.facebook.com/lacreperiamx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Best Day</div><div class="links"><a href="https://www.bestday.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/BestDayMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Santa Clara</div><div class="links"><a href="https://www.santaclara.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/SantaClaraMX" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Ramayus</div><div class="links"><span class="no-link">Sin enlace disponible</span></div></div>
+      <div class="brand-card"><div class="brand-name">Acccomm</div><div class="links"><span class="no-link">Sin enlace disponible</span></div></div>
+      <div class="brand-card"><div class="brand-name">Rosetas de Maíz</div><div class="links"><span class="no-link">Sin enlace disponible</span></div></div>
+      <div class="brand-card"><div class="brand-name">Milko</div><div class="links"><a href="https://www.facebook.com/milkomexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+    </div>
+  </section>
 
-  <div class="garantia">
-    <span class="garantia-icon">🔒</span>
-    <span>Compra segura · Tienda oficial Atomy · Sin riesgo</span>
-  </div>
-</section>
+  <!-- FAST FOOD -->
+  <section class="category" data-cat="Fast Food">
+    <div class="category-header">
+      <span class="category-name">Fast Food</span>
+      <span class="category-count">8 marcas</span>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">Taili</div><div class="links"><a href="https://www.facebook.com/tailimx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Rock & Work</div><div class="links"><a href="https://www.facebook.com/rockandworkpuebla" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Shirushi</div><div class="links"><a href="https://www.facebook.com/shirushimx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">La Suprema Salsa</div><div class="links"><a href="https://www.facebook.com/lasupremosalsa" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Wafflegg</div><div class="links"><a href="https://www.facebook.com/wafflegg" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Pearl Tea</div><div class="links"><a href="https://www.facebook.com/pearltea.mx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Dip&amp;Dip</div><div class="links"><a href="https://www.dip-dip.com" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/DipDipMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Little Caesars</div><div class="links"><a href="https://www.littlecaesars.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/LittleCaesarsMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+    </div>
+  </section>
 
-<!-- VENDEDOR -->
-<section class="vendedor-section reveal">
-  <div class="vendedor-avatar">AT</div>
-  <div class="vendedor-name">Alexa Torres</div>
-  <div class="vendedor-sub">Consultora Independiente Atomy · 📍 México</div>
-  <a href="https://wa.me/522214282564?text=Hola%20Alexa%2C%20quiero%20info%20del%20Colageno%20Atomy" class="vendedor-cta">💬 Escríbeme en WhatsApp</a>
-</section>
+  <!-- HOGAR -->
+  <section class="category" data-cat="Hogar">
+    <div class="category-header">
+      <span class="category-name">Hogar</span>
+      <span class="category-count">3 marcas</span>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">Ikea</div><div class="links"><a href="https://www.ikea.com/mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/IKEAMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Gaia</div><div class="links"><a href="https://www.facebook.com/gaiahomemx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Lunna</div><div class="links"><a href="https://www.facebook.com/lunnahogar" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+    </div>
+  </section>
+
+  <!-- BIENESTAR -->
+  <section class="category" data-cat="Bienestar">
+    <div class="category-header">
+      <span class="category-name">Bienestar</span>
+      <span class="category-count">9 marcas</span>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">AR Podólogos</div><div class="links"><a href="https://www.facebook.com/arpodologos" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">GNC</div><div class="links"><a href="https://www.gnc.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/GNCMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Óptica Americana</div><div class="links"><a href="https://www.opticaamericana.com" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/OpticaAmericana" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Óptica Moriel</div><div class="links"><a href="https://www.facebook.com/opticamoriel" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Prodermica</div><div class="links"><a href="https://www.facebook.com/prodermicapuebla" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Farmacias Similares</div><div class="links"><a href="https://www.farmaciasdesimilares.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/FarmaciasSimilares" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Súper Naturistas</div><div class="links"><a href="https://www.facebook.com/supernaturistas" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Nirvana</div><div class="links"><span class="no-link">Sin enlace disponible</span></div></div>
+      <div class="brand-card"><div class="brand-name">Dolorfin</div><div class="links"><span class="no-link">Sin enlace disponible</span></div></div>
+    </div>
+  </section>
+
+  <!-- DEPORTES -->
+  <section class="category" data-cat="Deportes">
+    <div class="category-header">
+      <span class="category-name">Deportes</span>
+      <span class="category-count">5 marcas</span>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">Garmin</div><div class="links"><a href="https://www.garmin.com/es-MX" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/GarminMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Sportico</div><div class="links"><a href="https://www.facebook.com/sportico.mx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Decathlon</div><div class="links"><a href="https://www.decathlon.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/DecathlonMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Sport Masters</div><div class="links"><a href="https://www.facebook.com/sportmastersmx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Under Ground</div><div class="links"><a href="https://www.facebook.com/undergroundpuebla" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+    </div>
+  </section>
+
+  <!-- BELLEZA -->
+  <section class="category" data-cat="Belleza">
+    <div class="category-header">
+      <span class="category-name">Belleza</span>
+      <span class="category-count">8 marcas</span>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">Belisama</div><div class="links"><a href="https://www.facebook.com/belisamapuebla" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">MC</div><div class="links"><span class="no-link">Sin enlace disponible</span></div></div>
+      <div class="brand-card"><div class="brand-name">Lady Lash</div><div class="links"><a href="https://www.facebook.com/ladylashmx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Machine</div><div class="links"><a href="https://www.facebook.com/machinesalon" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Pixxi</div><div class="links"><a href="https://www.facebook.com/pixxibeauty" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Sally Beauty</div><div class="links"><a href="https://www.sallybeauty.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/SallyBeautyMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Yamel</div><div class="links"><a href="https://www.yamel.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/YamelMX" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Fraiche</div><div class="links"><a href="https://www.facebook.com/fraichesalon" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+    </div>
+  </section>
+
+  <!-- ROPA Y CALZADO -->
+  <section class="category" data-cat="Ropa y Calzado">
+    <div class="category-header">
+      <span class="category-name">Ropa y Calzado</span>
+      <span class="category-count">9 marcas</span>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">Amor Infinito</div><div class="links"><a href="https://www.facebook.com/amorinfinitopuebla" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Candy</div><div class="links"><a href="https://www.facebook.com/candytienda" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Sas</div><div class="links"><span class="no-link">Sin enlace disponible</span></div></div>
+      <div class="brand-card"><div class="brand-name">Donna</div><div class="links"><a href="https://www.facebook.com/donnapuebla" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Gabriela's</div><div class="links"><span class="no-link">Sin enlace disponible</span></div></div>
+      <div class="brand-card"><div class="brand-name">Nero Store</div><div class="links"><a href="https://www.facebook.com/nerostoremx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Promoda</div><div class="links"><a href="https://www.promoda.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/PromModa" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Karma Love</div><div class="links"><a href="https://www.facebook.com/karmalovemx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">VikingCaps</div><div class="links"><a href="https://www.facebook.com/vikingcaps" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+    </div>
+  </section>
+
+  <!-- MODA INFANTIL -->
+  <section class="category" data-cat="Moda Infantil">
+    <div class="category-header">
+      <span class="category-name">Moda Infantil</span>
+      <span class="category-count">2 marcas</span>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">Carter's</div><div class="links"><a href="https://www.carters.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/CartersMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Tiri Tori</div><div class="links"><a href="https://www.facebook.com/tiritorimx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+    </div>
+  </section>
+
+  <!-- JOYERÍA -->
+  <section class="category" data-cat="Joyería">
+    <div class="category-header">
+      <span class="category-name">Joyería</span>
+      <span class="category-count">5 marcas</span>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">Silver House</div><div class="links"><a href="https://www.facebook.com/silverhousejoyeria" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Tezor</div><div class="links"><a href="https://www.facebook.com/tezorjoyeria" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Famma</div><div class="links"><a href="https://www.facebook.com/fammajoyeria" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Vaug Italy</div><div class="links"><a href="https://www.facebook.com/vaugitaly" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Joyería Irati</div><div class="links"><a href="https://www.facebook.com/joyeriairati" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="category" data-cat="Servicios">
+    <div class="category-header">
+      <span class="category-name">Servicios</span>
+      <span class="category-count">4 marcas</span>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">Auto Fin</div><div class="links"><a href="https://www.autofin.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/autofinmx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Agua de Puebla</div><div class="links"><a href="https://www.aguadepuebla.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/AguadePuebla" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Pressto</div><div class="links"><a href="https://www.pressto.com" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/PresstoMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Telmex</div><div class="links"><a href="https://www.telmex.com" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/TelmexMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+    </div>
+  </section>
+
+  <!-- TECNOLOGÍA -->
+  <section class="category" data-cat="Tecnología / Accesorios">
+    <div class="category-header">
+      <span class="category-name">Tecnología / Accesorios</span>
+      <span class="category-count">7 marcas</span>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">AT&amp;T</div><div class="links"><a href="https://www.att.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/ATTMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Movistar</div><div class="links"><a href="https://www.movistar.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/MovistarMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Steren Shop</div><div class="links"><a href="https://www.steren.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/SterenMX" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Telcel</div><div class="links"><a href="https://www.telcel.com" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/Telcel" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Mobo</div><div class="links"><a href="https://www.mobo.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/mobomx" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">AT&amp;T Business</div><div class="links"><a href="https://www.att.com.mx/empresas" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/ATTMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">macStore</div><div class="links"><a href="https://www.macstore.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/macstoremexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+    </div>
+  </section>
+
+  <!-- TRANSPORTE / OTROS -->
+  <section class="category" data-cat="Transporte / Otros">
+    <div class="category-header">
+      <span class="category-name">Transporte / Otros</span>
+      <span class="category-count">4 marcas</span>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card"><div class="brand-name">ADO</div><div class="links"><a href="https://www.ado.com.mx" class="link-btn link-web icon-web" target="_blank">Sitio web</a><a href="https://www.facebook.com/ADOMexico" class="link-btn link-fb icon-fb" target="_blank">Facebook</a></div></div>
+      <div class="brand-card"><div class="brand-name">Cerrajería</div><div class="links"><span class="no-link">Sin enlace disponible</span></div></div>
+      <div class="brand-card"><div class="brand-name">Radial</div><div class="links"><span class="no-link">Sin enlace disponible</span></div></div>
+      <div class="brand-card"><div class="brand-name">FunJungle</div><div class="links"><span class="no-link">Sin enlace disponible</span></div></div>
+    </div>
+  </section>
+
+</main>
 
 <footer>
-  <p>© 2025 · Distribuidora independiente Atomy · Los resultados pueden variar. Este producto no pretende diagnosticar, tratar o curar enfermedades.</p>
+  Directorio generado con base en <a href="https://viasanangel.com" target="_blank">viasanangel.com</a> · Atlixcáyotl 1504, Puebla · Tel: 222 225 23 25
 </footer>
 
 <script>
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  function filterBrands() {
+    const q = document.getElementById('search').value.toLowerCase().trim();
+    let count = 0;
+    document.querySelectorAll('.category').forEach(cat => {
+      let catVisible = 0;
+      cat.querySelectorAll('.brand-card').forEach(card => {
+        const name = card.querySelector('.brand-name').textContent.toLowerCase();
+        const show = !q || name.includes(q);
+        card.classList.toggle('hidden', !show);
+        if (show) { count++; catVisible++; }
+      });
+      cat.classList.toggle('hidden', catVisible === 0);
+    });
+    document.getElementById('count').textContent = count;
+  }
 </script>
-
 </body>
 </html>
